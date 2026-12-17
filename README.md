@@ -98,6 +98,34 @@ cp ~/.config/omarchy/themes/kiri-kage/extras/fastfetch/logo.txt ~/.config/fastfe
 fastfetch
 ```
 
+### 5. Optional Ghostty light theme (`Kirikage`)
+
+[`extras/ghostty/Kirikage`](extras/ghostty/Kirikage) is a light teal theme for Ghostty. It flips the dark desktop palette onto a pale mist-teal canvas (`#E2F2F0`) with `#0B1313` text (16.29:1 contrast), a `#0D9488` cursor, and `#99F6E4` selections.
+
+If you installed this theme with Omarchy, copy the file into your Ghostty themes directory:
+
+```bash
+mkdir -p ~/.config/ghostty/themes
+cp ~/.config/omarchy/themes/kiri-kage/extras/ghostty/Kirikage ~/.config/ghostty/themes/Kirikage
+```
+
+If you use Ghostty on another system, download the theme directly:
+
+```bash
+mkdir -p ~/.config/ghostty/themes
+curl -fsSL https://raw.githubusercontent.com/hexawulf/omarchy-kiri-kage-theme/main/extras/ghostty/Kirikage \
+  -o ~/.config/ghostty/themes/Kirikage
+```
+
+Then set `theme = Kirikage` in `~/.config/ghostty/config`. On Omarchy, comment out the dynamic theme include line so Ghostty keeps the light palette:
+
+```ini
+# config-file = ?"~/.local/state/omarchy/current/theme/ghostty.conf"
+theme = Kirikage
+```
+
+Reload running Ghostty windows with `omarchy-restart-terminal` (or `Ctrl + Shift + ,` in Ghostty).
+
 ---
 
 ## Canonical 0xWulf teal palette
@@ -153,6 +181,7 @@ This repository targets the Omarchy 4.x template engine. It is a dark theme (no 
 - `btop.theme`: Custom dark teal theme for `btop` CPU, memory, network, temperature, and process graphs.
 - `backgrounds/1-kirikage.jpg`: Bundled 2720×1530 sentinel wallpaper.
 - `extras/fastfetch/`: Optional `kiri-kage` Fastfetch config and ASCII sentinel emblem.
+- `extras/ghostty/Kirikage`: Optional light teal Ghostty theme (`#E2F2F0` canvas, `#0B1313` text, `#0D9488` cursor, `#99F6E4` selection).
 - `extras/hypr/looknfeel.lua`: Optional Hyprland geometry snippet (`10px` rounding, balanced gaps, light blur, `#134E4A` shadows).
 - `preview.png`, `previews/desktop.jpg`, and `previews/palette.png`: Live desktop and palette preview images.
 
