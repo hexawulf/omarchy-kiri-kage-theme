@@ -1,6 +1,6 @@
--- kiri-kage (霧影の番兵) — Optional Hyprland window geometry & mist-shadow profile
+-- kiri-kage (霧影の番兵): optional Hyprland window geometry and teal shadow profile
 -- Append to ~/.config/hypr/looknfeel.lua, then run: hyprctl reload && hyprctl configerrors
--- (Omarchy applies active/inactive border gradients automatically from colors.toml.)
+-- Omarchy generates active and inactive border gradients from colors.toml.
 hl.config({
   general = {
     gaps_in = 6,

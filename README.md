@@ -1,45 +1,57 @@
-# kiri-kage — 霧影の番兵 (*Kirikage no Banpei*)
+# kiri-kage: 霧影の番兵 (*Kirikage no Banpei*)
 
-> *"Sentinel of the Mist Shadow"* — a dark cyberpunk-mist theme for [Omarchy](https://omarchy.org/), strictly anchored on the canonical **0xWulf** teal palette.
+> "Sentinel of the Mist Shadow." A dark theme for [Omarchy](https://omarchy.org/) built on the canonical 0xWulf teal palette.
 
-![kiri-kage desktop and palette preview](preview.png)
+![kiri-kage live desktop](previews/desktop.jpg)
 
-## The Story of *Kirikage no Banpei*
+## The story of Kirikage no Banpei
 
-Beyond the last drenched commuter rail of Sector Nine, the neon alleys dissolve into cold rain and wet coastal fog. Down in the lower wards, flickering kanji signage bleeds fractured teal light across oil-slicked asphalt; up on the perimeter ridge, the towers disappear altogether behind a wall of luminous sea-mist.
+Past the last wet commuter rail of Sector Nine, the neon alleys end in cold rain and coastal fog. Down in the lower wards, kanji signs spill teal light across slick asphalt. Up on the perimeter ridge, the towers vanish behind a thick wall of sea mist.
 
-That ridge belongs to the **霧影の番兵 (*Kirikage no Banpei*)** — the silent watchers of the mist shadow.
+That ridge belongs to the **霧影の番兵 (*Kirikage no Banpei*)**, the quiet watchers of the mist shadow.
 
-Out where the grid ends and wild sedge reclaims the drainage embankments, a lone scout stands watch in a rain-heavy olive parka, rifle resting quiet across her coat. Half a pace behind her rises Unit K-09: an older boxy bipedal sentry whose chipped ceramic plating is scarred with oxidized iron and saltwater rust, its whip antenna drinking static from the storm clouds while its twin optic rings glow a steady, unmistakable `#14B8A6`. Neither speaks. In the mist, sound travels wrong, and every reflection on wet steel is either a signal or a ghost.
+Out where the power grid stops and tall grass covers the drainage banks, a lone scout stands watch in a rain-heavy olive parka. She holds her rifle low across her coat. Half a step behind her stands Unit K-09, an older boxy bipedal sentry. Rust and saltwater scar its chipped ceramic plates, and its whip antenna pulls static from the clouds while its twin optics glow a steady `#14B8A6`. In heavy fog, sound carries wrong, and every pale reflection on wet steel could be a signal or a ghost.
 
-Long after the lower districts blink out for the night, the sentinel and her scout hold the perimeter—eyes trained on the fog line, waiting for whatever crosses out of the static, bathed in cold rain and deep murky teal light.
+Long after the lower districts go dark for the night, the scout and her sentry hold the ridge. They watch the fog line in cold rain and deep teal light.
 
-**kiri-kage** brings that quiet vigilance to your Omarchy desktop: murky teal-black surfaces (`#0B1313`) that let focus settle without harsh glare, frosted pale-teal typography (`#E2F2F0` / `#99F6E4`) for effortless night legibility, deep shadow selections (`#134E4A`), and glowing canonical `0xWulf` teal borders and highlights (`#14B8A6` → `#0D9488`, hover `#5EEAD4`).
+**kiri-kage** brings that night palette to your desktop. Murky teal-black surfaces (`#0B1313`) cut glare during late sessions. Frosted pale-teal text (`#E2F2F0` and `#99F6E4`) stays sharp on dark panes, while deep shadow selections (`#134E4A`) and canonical 0xWulf teal accents (`#14B8A6`, `#0D9488`, `#5EEAD4`) mark focus.
 
 ---
 
-## Installation & Activation
+## Screenshots
 
-### 1. Install & Activate the Theme (Recommended)
+| Live desktop (Hyprland, Omarchy Shell, dock) | Palette and contrast preview (`omarchy agent look`) |
+|---|---|
+| ![kiri-kage live desktop](previews/desktop.jpg) | ![kiri-kage palette preview](previews/palette.png) |
+
+---
+
+## Installation and activation
+
+### 1. Install and activate the theme
+
+Run these commands in a terminal:
 
 ```bash
 omarchy theme install https://github.com/hexawulf/omarchy-kiri-kage-theme.git
 omarchy theme set kiri-kage
 ```
 
-Or via the Omarchy menu: **Install → Style → Theme**, paste the repository URL, then select **Kiri Kage** under **Style → Theme** (`Super + Ctrl + Shift + Space`).
+You can also install from the Omarchy menu. Open **Install > Style > Theme**, paste the repository URL, and choose **Kiri Kage** under **Style > Theme** (`Super + Ctrl + Shift + Space`).
 
-### 2. Wallpaper
+### 2. Apply the wallpaper
 
-`backgrounds/1-kirikage.jpg` (2720×1530) is bundled and activated automatically by `omarchy theme set kiri-kage`. To re-select or point Omarchy at a custom copy manually:
+`omarchy theme set kiri-kage` activates `backgrounds/1-kirikage.jpg` (2720×1530) automatically. To apply the bundled wallpaper manually, run:
 
 ```bash
 omarchy theme bg set ~/.config/omarchy/themes/kiri-kage/backgrounds/1-kirikage.jpg
 ```
 
-### 3. Optional Hyprland Window Metrics (Rounding, Blur & Deep Teal Shadows)
+### 3. Optional Hyprland window settings
 
-For security, `omarchy theme install` ignores `.lua` files from cloned repositories and generates active/inactive Hyprland window border colors (`#14B8A6` → `#0D9488`, inactive `#134E4A`) automatically from `colors.toml`. To pair **kiri-kage** with its intended `10px` rounding, subtle atmospheric blur, balanced gaps, and deep teal shadows, append [`extras/hypr/looknfeel.lua`](extras/hypr/looknfeel.lua) to `~/.config/hypr/looknfeel.lua`:
+For security, `omarchy theme install` ignores `.lua` files from cloned repositories. Omarchy still generates active and inactive Hyprland border colors (`#14B8A6` to `#0D9488`, inactive `#134E4A`) directly from `colors.toml`.
+
+If you want `10px` rounding, light blur, balanced gaps, and deep teal shadows, append [`extras/hypr/looknfeel.lua`](extras/hypr/looknfeel.lua) to `~/.config/hypr/looknfeel.lua`:
 
 ```lua
 hl.config({
@@ -66,15 +78,17 @@ hl.config({
 })
 ```
 
-Then reload and verify Hyprland:
+Then reload Hyprland and check for config errors:
 
 ```bash
 hyprctl reload && hyprctl configerrors
 ```
 
-### 4. Optional Fastfetch Configuration (`0xWulf` Teal Branding)
+### 4. Optional Fastfetch setup
 
-A custom `kiri-kage` / `0xWulf` Fastfetch layout and ASCII sentinel emblem are shipped under [`extras/fastfetch/`](extras/fastfetch/) so they never interfere with `omarchy theme install`. To install them locally (backing up any existing user config first):
+[`extras/fastfetch/`](extras/fastfetch/) holds a `kiri-kage` Fastfetch config and ASCII sentinel emblem. They live under `extras/` so `omarchy theme install` does not treat them as root theme files.
+
+To install them locally, save a copy of any existing config and copy both files into `~/.config/fastfetch/`:
 
 ```bash
 mkdir -p ~/.config/fastfetch
@@ -86,25 +100,25 @@ fastfetch
 
 ---
 
-## Canonical `0xWulf` Teal Palette Reference
+## Canonical 0xWulf teal palette
 
-Every surface, border, accent, and text token is anchored strictly on the canonical **0xWulf** teal hex palette. OKLCH coordinates are provided for perceptual reference only; canonical hex values are unaltered. Primary text (`#E2F2F0`) achieves **16.29:1** WCAG contrast on `#0B1313`, muted teal text (`#99F6E4`) achieves **14.92:1**, and primary accent (`#14B8A6`) achieves **7.55:1**.
+Every surface, border, accent, and text token uses the exact canonical 0xWulf teal hex codes. The table lists OKLCH values for reference only and leaves every canonical hex code unchanged. Primary text (`#E2F2F0`) reaches 16.29:1 WCAG contrast on `#0B1313`. Muted teal text (`#99F6E4`) reaches 14.92:1, and the primary accent (`#14B8A6`) reaches 7.55:1.
 
-### Canonical Core Tokens
+### Core tokens
 
 | Role | Token(s) | Canonical Hex | OKLCH (Reference) | Contrast on `#0B1313` |
 |---|---|---|---|---|
-| **Primary Accent (Teal 500)** | `accent`, `cyan`, `icon_mark` | `#14B8A6` | `oklch(0.704 0.1230 182.5)` | 7.55:1 |
-| **Active Accent / Light Border (Teal 600)** | `hyprland_active_border` end, shell borders | `#0D9488` | `oklch(0.600 0.1038 184.7)` | 5.02:1 |
-| **Glow / Highlight / Hover (Teal 300)** | `bright_cyan`, bar active, hover & selected text | `#5EEAD4` | `oklch(0.855 0.1251 181.1)` | 12.71:1 |
-| **Dark Highlight / Link (Teal 400)** | `splash_accent`, selected control, countdown | `#2DD4BF` | `oklch(0.785 0.1325 181.9)` | 10.10:1 |
-| **Deep Teal Shadow (Teal 900)** | `selection`, `hyprland_inactive_border`, shadow tint | `#134E4A` | `oklch(0.386 0.0590 188.4)` | 1.98:1 |
-| **Deep Teal Base (Teal 700)** | idle control borders, graph lows | `#0F766E` | `oklch(0.511 0.0861 186.4)` | 3.44:1 |
-| **Base Dark Background** | `background`, bar (`0.80` alpha), terminal bg | `#0B1313` | `oklch(0.179 0.0121 196.1)` | 1.00:1 |
-| **Foreground / Primary Text** | `foreground`, `selection_foreground` | `#E2F2F0` | `oklch(0.949 0.0171 187.9)` | 16.29:1 |
-| **Muted Teal Text** | `light_foreground`, lock placeholder, menu focus | `#99F6E4` | `oklch(0.910 0.0927 180.4)` | 14.92:1 |
+| Primary accent (Teal 500) | `accent`, `cyan`, `icon_mark` | `#14B8A6` | `oklch(0.704 0.1230 182.5)` | 7.55:1 |
+| Active accent / light border (Teal 600) | `hyprland_active_border` end, shell borders | `#0D9488` | `oklch(0.600 0.1038 184.7)` | 5.02:1 |
+| Glow / highlight / hover (Teal 300) | `bright_cyan`, bar active, hover and selected text | `#5EEAD4` | `oklch(0.855 0.1251 181.1)` | 12.71:1 |
+| Dark highlight / link (Teal 400) | `splash_accent`, selected control, countdown | `#2DD4BF` | `oklch(0.785 0.1325 181.9)` | 10.10:1 |
+| Deep teal shadow (Teal 900) | `selection`, `hyprland_inactive_border`, shadow tint | `#134E4A` | `oklch(0.386 0.0590 188.4)` | 1.98:1 |
+| Deep teal base (Teal 700) | idle control borders, graph lows | `#0F766E` | `oklch(0.511 0.0861 186.4)` | 3.44:1 |
+| Base dark background | `background`, bar (`0.80` alpha), terminal bg | `#0B1313` | `oklch(0.179 0.0121 196.1)` | 1.00:1 |
+| Foreground / primary text | `foreground`, `selection_foreground` | `#E2F2F0` | `oklch(0.949 0.0171 187.9)` | 16.29:1 |
+| Muted teal text | `light_foreground`, lock placeholder, menu focus | `#99F6E4` | `oklch(0.910 0.0927 180.4)` | 14.92:1 |
 
-### Supporting Dark Surfaces & Terminal ANSI 16-Color Scheme
+### Extra dark surfaces and terminal ANSI 16 colors
 
 | Slot / Token | Name | Hex | OKLCH (Reference) | Contrast on `#0B1313` |
 |---|---|---|---|---|
@@ -130,21 +144,21 @@ Every surface, border, accent, and text token is anchored strictly on the canoni
 
 ---
 
-## What This Theme Ships
+## What this theme ships
 
-Structured cleanly for **Omarchy 4.x**'s template engine (strictly dark mode—no `light.mode` file, and zero code-executing files at repository root so `omarchy theme install` succeeds without warnings):
+This repository targets the Omarchy 4.x template engine. It is a dark theme (no `light.mode` marker) and keeps code-executing files out of the root directory so `omarchy theme install` runs cleanly with no warnings.
 
-- `colors.toml` — Complete semantic dark palette (`mode = "dark"`), automatically generating themed configs for **Hyprland** (`#14B8A6` → `#0D9488` active gradient, `#134E4A` inactive border), **foot**, **Ghostty**, **Alacritty**, **Kitty**, **Neovim**, **Helix**, **VS Code**, **Obsidian**, **Qt**, **GTK**, **Chromium**, **Claude**, **Pi**, boot splash, and login screen.
-- `shell.toml` — Bespoke Omarchy Shell (Quickshell) surface overrides: murky translucent top bar (`#0B1313` @ `0.80` alpha), glowing `#14B8A6` / `#5EEAD4` launcher and menu highlights, deep `#134E4A` selected surfaces, `#2DD4BF` notification countdowns, and frosted teal lock-screen input rings.
-- `btop.theme` — Custom dark teal-mist system monitor theme across CPU, memory, network, temperature, and process graphs.
-- `backgrounds/1-kirikage.jpg` — Bundled 2720×1530 *Kirikage no Banpei* sentinel wallpaper.
-- `extras/fastfetch/` — Optional `kiri-kage` / `0xWulf` truecolor Fastfetch config and ASCII sentinel emblem.
-- `extras/hypr/looknfeel.lua` — Optional Hyprland window geometry (`10px` rounding, balanced gaps, subtle blur, deep `#134E4A` shadows).
-- `preview.png` & `previews/palette.png` — Rendered Omarchy theme preview.
+- `colors.toml`: Dark palette (`mode = "dark"`). Omarchy generates configs from it for Hyprland borders (`#14B8A6` to `#0D9488`, inactive `#134E4A`) and terminals (foot, Ghostty, Alacritty, Kitty). It also themes Neovim, Helix, VS Code, Obsidian, Qt, GTK, Chromium, Claude, Pi, the boot splash, and the login screen.
+- `shell.toml`: Omarchy Shell (Quickshell) surface overrides. Sets a translucent `#0B1313` top bar (`0.80` alpha), `#14B8A6` and `#5EEAD4` highlights for the launcher and menus, `#134E4A` selection fills, `#2DD4BF` notification countdowns, and teal lock-screen rings.
+- `btop.theme`: Custom dark teal theme for `btop` CPU, memory, network, temperature, and process graphs.
+- `backgrounds/1-kirikage.jpg`: Bundled 2720×1530 sentinel wallpaper.
+- `extras/fastfetch/`: Optional `kiri-kage` Fastfetch config and ASCII sentinel emblem.
+- `extras/hypr/looknfeel.lua`: Optional Hyprland geometry snippet (`10px` rounding, balanced gaps, light blur, `#134E4A` shadows).
+- `preview.png`, `previews/desktop.jpg`, and `previews/palette.png`: Live desktop and palette preview images.
 
 ---
 
-## Author & License
+## Author and license
 
-Created by **Erling Wulf Weinreich (0xWulf)** · `dev@0xwulf.dev`  
+Created by Erling Wulf Weinreich (0xWulf) · `dev@0xwulf.dev`  
 Licensed under the [MIT License](LICENSE).

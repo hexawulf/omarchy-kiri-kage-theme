@@ -1,7 +1,6 @@
-# kiri-kage (霧影の番兵) — Omarchy Shell surface tokens
-# Deep murky teal-black translucency (#0B1313 @ 80%), glowing canonical 0xWulf
-# teal accents (#14B8A6 / #0D9488 / #2DD4BF / #5EEAD4), and crisp frosted pale
-# teal typography (#E2F2F0 / #99F6E4).
+# kiri-kage (霧影の番兵): Omarchy Shell surface tokens
+# Translucent dark teal-black surfaces (#0B1313 at 0.80 alpha), canonical 0xWulf
+# teal accents (#14B8A6, #0D9488, #2DD4BF, #5EEAD4), and pale teal text (#E2F2F0, #99F6E4).
 
 [bar]
 background = "#0b1313"
