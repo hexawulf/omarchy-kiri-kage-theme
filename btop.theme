@@ -1,0 +1,96 @@
+# kiri-kage (霧影の番兵) — btop Dark Teal Mist Theme
+# Canonical 0xWulf teal gradients on deep murky teal-black (#0B1313).
+
+# Main background
+theme[main_bg]="#0b1313"
+
+# Main text color
+theme[main_fg]="#e2f2f0"
+
+# Title color for boxes
+theme[title]="#99f6e4"
+
+# Highlight color for keyboard shortcuts
+theme[hi_fg]="#5eead4"
+
+# Background color of selected item in processes box
+theme[selected_bg]="#134e4a"
+
+# Foreground color of selected item in processes box
+theme[selected_fg]="#5eead4"
+
+# Color of inactive/disabled text
+theme[inactive_fg]="#5f8f8b"
+
+# Color of text appearing on top of graphs
+theme[graph_text]="#99f6e4"
+
+# Background color of the percentage meters
+theme[meter_bg]="#134e4a"
+
+# Misc colors for processes box
+theme[proc_misc]="#2dd4bf"
+
+# CPU, Memory, Network, Proc box outline colors
+theme[cpu_box]="#14b8a6"
+theme[mem_box]="#0d9488"
+theme[net_box]="#2dd4bf"
+theme[proc_box]="#0f766e"
+
+# Box divider line and small boxes line color
+theme[div_line]="#134e4a"
+
+# Temperature graph color (Deep Teal -> Sodium Mist -> Rust Crimson)
+theme[temp_start]="#14b8a6"
+theme[temp_mid]="#e6c07b"
+theme[temp_end]="#e06c75"
+
+# CPU graph colors (Active Teal -> Dark Highlight -> Glow)
+theme[cpu_start]="#0d9488"
+theme[cpu_mid]="#14b8a6"
+theme[cpu_end]="#5eead4"
+
+# Mem/Disk free meter (Deep Teal -> Primary Teal -> Frosted Glow)
+theme[free_start]="#0f766e"
+theme[free_mid]="#14b8a6"
+theme[free_end]="#5eead4"
+
+# Mem/Disk cached meter (Active Teal -> Glacier Blue -> Dusk Violet)
+theme[cached_start]="#0d9488"
+theme[cached_mid]="#38bdf8"
+theme[cached_end]="#a78bfa"
+
+# Mem/Disk available meter (Dark Highlight -> Sodium Mist -> Oxidized Iron)
+theme[available_start]="#2dd4bf"
+theme[available_mid]="#e6c07b"
+theme[available_end]="#e59866"
+
+# Mem/Disk used meter (Primary Teal -> Sodium Mist -> Rust Crimson)
+theme[used_start]="#14b8a6"
+theme[used_mid]="#e6c07b"
+theme[used_end]="#e06c75"
+
+# Download graph colors (Deep Teal -> Primary Teal -> Glow)
+theme[download_start]="#0f766e"
+theme[download_mid]="#14b8a6"
+theme[download_end]="#5eead4"
+
+# Upload graph colors (Active Teal -> Glacier Blue -> Dusk Violet)
+theme[upload_start]="#0d9488"
+theme[upload_mid]="#38bdf8"
+theme[upload_end]="#a78bfa"
+
+# Process box color gradient for threads, mem and cpu usage
+theme[process_start]="#0f766e"
+theme[process_mid]="#14b8a6"
+theme[process_end]="#5eead4"
+
+# Graph gradient colors (deep murky teal-black to luminous frost)
+theme[gradient_color_0]="#0b1313"
+theme[gradient_color_1]="#102120"
+theme[gradient_color_2]="#134e4a"
+theme[gradient_color_3]="#0f766e"
+theme[gradient_color_4]="#0d9488"
+theme[gradient_color_5]="#14b8a6"
+theme[gradient_color_6]="#2dd4bf"
+theme[gradient_color_7]="#5eead4"

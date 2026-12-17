@@ -1,0 +1,45 @@
+# kiri-kage (霧影の番兵 — Sentinel of the Mist Shadow)
+# Dark cyberpunk-mist theme anchored strictly on the canonical 0xWulf teal palette
+# and calibrated against backgrounds/1-kirikage.jpg.
+mode = "dark"
+
+accent = "#14b8a6"
+selection = "#134e4a"
+selection_foreground = "#e2f2f0"
+muted = "#5f8f8b"
+
+# Active border: canonical 0xWulf teal gradient (#14B8A6 -> #0D9488).
+# Inactive border: deep teal shadow (#134E4A).
+hyprland_active_border = "rgba(14b8a6ee) rgba(0d9488ee) 45deg"
+hyprland_inactive_border = "rgba(134e4acc)"
+
+background = "#0b1313"
+dark_background = "#070d0d"
+darker_background = "#040808"
+lighter_background = "#102120"
+
+foreground = "#e2f2f0"
+dark_foreground = "#5f8f8b"
+light_foreground = "#99f6e4"
+bright_foreground = "#f0fdfa"
+
+red = "#e06c75"
+yellow = "#e6c07b"
+orange = "#e59866"
+green = "#34d399"
+cyan = "#14b8a6"
+blue = "#38bdf8"
+magenta = "#a78bfa"
+brown = "#9c6b4e"
+
+bright_red = "#f48790"
+bright_yellow = "#f2d398"
+bright_green = "#6ee7b7"
+bright_cyan = "#5eead4"
+bright_blue = "#7dd3fc"
+bright_magenta = "#c4b5fd"
+
+# App icon mark and boot-splash accents in canonical 0xWulf teal.
+icon_mark = "#14b8a6"
+splash_accent = "#2dd4bf"
+splash_foreground = "#e2f2f0"

@@ -1,0 +1,134 @@
+# kiri-kage (霧影の番兵) — Omarchy Shell surface tokens
+# Deep murky teal-black translucency (#0B1313 @ 80%), glowing canonical 0xWulf
+# teal accents (#14B8A6 / #0D9488 / #2DD4BF / #5EEAD4), and crisp frosted pale
+# teal typography (#E2F2F0 / #99F6E4).
+
+[bar]
+background = "#0b1313"
+background-alpha = 0.80
+text = "#e2f2f0"
+active = "#5eead4"
+scale-with-font = true
+size-horizontal = 26
+size-vertical = 28
+
+[hyprland]
+active-border = "rgba(14b8a6ee) rgba(0d9488ee) 45deg"
+active-border-foreground = "#14b8a6"
+
+[controls]
+normal-color = "#e2f2f0"
+normal-fill-alpha = 0.05
+normal-border = "#0f766e"
+normal-border-width = 1
+normal-border-alpha = 0.55
+hover-cursor-color = "#5eead4"
+hover-cursor-fill-alpha = 0.14
+hover-cursor-border = "#5eead4"
+hover-cursor-border-width = 1
+hover-cursor-border-alpha = 0.65
+focus-color = "#14b8a6"
+focus-fill-alpha = 0.16
+focus-border = "#14b8a6"
+focus-border-width = 1
+focus-border-alpha = 0.85
+selected-color = "#2dd4bf"
+selected-fill-alpha = 0.22
+selected-border = "#0d9488"
+selected-border-width = 1
+selected-border-alpha = 0.75
+pressed-fill-alpha = 0.28
+selection-fill-alpha = 0.40
+
+[spacing]
+scale = 1.0
+scale-with-font = true
+
+[font]
+base-size = 12
+
+[popups]
+background = "#0b1313"
+background-alpha = 0.92
+text = "#e2f2f0"
+border = "hyprland.active-border"
+border-alpha = 1.0
+border-width = 1
+
+[tooltip]
+background = "#070d0d"
+background-alpha = 0.96
+text = "#e2f2f0"
+border = "#0d9488"
+border-alpha = 0.95
+
+[notifications]
+background = "#0b1313"
+background-alpha = 0.90
+text = "#e2f2f0"
+border = "hyprland.active-border"
+border-alpha = 1.0
+border-width = 2
+countdown = "#2dd4bf"
+
+[launcher]
+background = "#0b1313"
+background-alpha = 0.90
+text = "#e2f2f0"
+border = "hyprland.active-border"
+border-alpha = 0.95
+scrim = "#040808"
+scrim-alpha = 0.55
+selected-background = "#134e4a"
+selected-background-alpha = 0.88
+selected-text = "#5eead4"
+selected-border = "#14b8a6"
+selected-border-alpha = 0.90
+
+[menu]
+background = "#0b1313"
+background-alpha = 0.92
+text = "#e2f2f0"
+border = "#0d9488"
+border-alpha = 0.90
+scrim = "#040808"
+scrim-alpha = 0.50
+selected-background = "#134e4a"
+selected-background-alpha = 0.85
+selected-text = "#99f6e4"
+selected-border = "#14b8a6"
+selected-border-alpha = 0.85
+
+[polkit]
+background = "#0b1313"
+background-alpha = 0.94
+text = "#e2f2f0"
+text-error = "#e06c75"
+border = "hyprland.active-border"
+border-error = "#e06c75"
+border-alpha = 1.0
+scrim = "#040808"
+scrim-alpha = 0.55
+accent = "#14b8a6"
+
+[lock]
+background = "#0b1313"
+background-alpha = 0.82
+text = "#e2f2f0"
+placeholder = "#99f6e4"
+text-error = "#e06c75"
+border = "#0d9488"
+border-active = "hyprland.active-border"
+border-error = "#e06c75"
+border-alpha = 1.0
+selection = "#14b8a6"
+selection-alpha = 0.45
+
+[image-picker]
+scrim = "#040808"
+scrim-alpha = 0.45
+text = "#e2f2f0"
+selected-border = "#14b8a6"
+selected-border-alpha = 1.0
+unselected-border = "#0f766e"
+unselected-border-alpha = 0.45
