@@ -24,6 +24,12 @@ Long after the lower districts go dark for the night, the scout and her sentry h
 |---|---|
 | ![kiri-kage live desktop](previews/desktop.jpg) | ![kiri-kage palette preview](previews/palette.png) |
 
+### Boot and theme-switch intro
+
+Omarchy 4.5 and newer play [`backgrounds/intros/1-kirikage.mp4`](backgrounds/intros/1-kirikage.mp4) automatically at login or when you switch to **kiri-kage**. Coastal fog sweeps across the ridge and clears into the static sentinel wallpaper. Select the preview below for the full 2560x1440 video.
+
+[![kiri-kage mist-shadow intro preview](previews/intro-kirikage.webp)](backgrounds/intros/1-kirikage.mp4)
+
 ---
 
 ## Installation and activation
@@ -180,10 +186,11 @@ This repository targets the Omarchy 4.x template engine. It is a dark theme (no 
 - `shell.toml`: Omarchy Shell (Quickshell) surface overrides. Sets a translucent `#0B1313` top bar (`0.80` alpha), `#14B8A6` and `#5EEAD4` highlights for the launcher and menus, `#134E4A` selection fills, `#2DD4BF` notification countdowns, and teal lock-screen rings.
 - `btop.theme`: Custom dark teal theme for `btop` CPU, memory, network, temperature, and process graphs.
 - `backgrounds/1-kirikage.jpg`: Bundled 2720×1530 sentinel wallpaper.
+- `backgrounds/intros/1-kirikage.mp4`: 5.2-second mist-shadow boot and theme-switch intro (2560x1440, 24 fps, H.264).
 - `extras/fastfetch/`: Optional `kiri-kage` Fastfetch config and ASCII sentinel emblem.
 - `extras/ghostty/Kirikage`: Optional light teal Ghostty theme (`#E2F2F0` canvas, `#0B1313` text, `#0D9488` cursor, `#99F6E4` selection).
 - `extras/hypr/looknfeel.lua`: Optional Hyprland geometry snippet (`10px` rounding, balanced gaps, light blur, `#134E4A` shadows).
-- `preview.png`, `previews/desktop.jpg`, and `previews/palette.png`: Live desktop and palette preview images.
+- `preview.png` and `previews/`: Live desktop, palette, and animated WebP intro previews.
 
 ---
 
