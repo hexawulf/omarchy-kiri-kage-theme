@@ -186,9 +186,7 @@ This repository targets the Omarchy 4.x template engine. It is a dark theme (no 
 - `shell.toml`: Omarchy Shell (Quickshell) surface overrides. Sets a translucent `#0B1313` top bar (`0.80` alpha), `#14B8A6` and `#5EEAD4` highlights for the launcher and menus, `#134E4A` selection fills, `#2DD4BF` notification countdowns, and teal lock-screen rings.
 - `btop.theme`: Custom dark teal theme for `btop` CPU, memory, network, temperature, and process graphs.
 - `backgrounds/1-kirikage.jpg`: Bundled 2688×1512 sentinel wallpaper (main).
-- `backgrounds/2-kirikage.jpg`: Original 2720×1530 sentinel wallpaper, with the scout's rifle.
 - `backgrounds/intros/1-kirikage.mp4`: 5.2-second mist-shadow boot and theme-switch intro (2560x1440, 24 fps, H.264).
-- `backgrounds/intros/2-kirikage.mp4`: Original intro for `2-kirikage.jpg`, played when you cycle to that wallpaper.
 - `extras/fastfetch/`: Optional `kiri-kage` Fastfetch config and ASCII sentinel emblem.
 - `extras/ghostty/Kirikage`: Optional light teal Ghostty theme (`#E2F2F0` canvas, `#0B1313` text, `#0D9488` cursor, `#99F6E4` selection).
 - `extras/hypr/looknfeel.lua`: Optional Hyprland geometry snippet (`10px` rounding, balanced gaps, light blur, `#134E4A` shadows).
