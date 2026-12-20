@@ -10,7 +10,7 @@ Past the last wet commuter rail of Sector Nine, the neon alleys end in cold rain
 
 That ridge belongs to the **霧影の番兵 (*Kirikage no Banpei*)**, the quiet watchers of the mist shadow.
 
-Out where the power grid stops and tall grass covers the drainage banks, a lone scout stands watch in a rain-heavy olive parka. She holds her rifle low across her coat. Half a step behind her stands Unit K-09, an older boxy bipedal sentry. Rust and saltwater scar its chipped ceramic plates, and its whip antenna pulls static from the clouds while its twin optics glow a steady `#14B8A6`. In heavy fog, sound carries wrong, and every pale reflection on wet steel could be a signal or a ghost.
+Out where the power grid stops and tall grass covers the drainage banks, a lone scout stands watch in a rain-heavy olive parka. She grips the strap of her canvas pack against the cold. Half a step behind her stands Unit K-09, an older boxy bipedal sentry. Rust and saltwater scar its chipped ceramic plates, and its whip antenna pulls static from the clouds while its twin optics glow a steady `#14B8A6`. In heavy fog, sound carries wrong, and every pale reflection on wet steel could be a signal or a ghost.
 
 Long after the lower districts go dark for the night, the scout and her sentry hold the ridge. They watch the fog line in cold rain and deep teal light.
 
@@ -47,7 +47,7 @@ You can also install from the Omarchy menu. Open **Install > Style > Theme**, pa
 
 ### 2. Apply the wallpaper
 
-`omarchy theme set kiri-kage` activates `backgrounds/1-kirikage.jpg` (2720×1530) automatically. To apply the bundled wallpaper manually, run:
+`omarchy theme set kiri-kage` activates `backgrounds/1-kirikage.jpg` (2688×1512) automatically. To apply the bundled wallpaper manually, run:
 
 ```bash
 omarchy theme bg set ~/.config/omarchy/themes/kiri-kage/backgrounds/1-kirikage.jpg
@@ -185,8 +185,10 @@ This repository targets the Omarchy 4.x template engine. It is a dark theme (no 
 - `colors.toml`: Dark palette (`mode = "dark"`). Omarchy generates configs from it for Hyprland borders (`#14B8A6` to `#0D9488`, inactive `#134E4A`) and terminals (foot, Ghostty, Alacritty, Kitty). It also themes Neovim, Helix, VS Code, Obsidian, Qt, GTK, Chromium, Claude, Pi, the boot splash, and the login screen.
 - `shell.toml`: Omarchy Shell (Quickshell) surface overrides. Sets a translucent `#0B1313` top bar (`0.80` alpha), `#14B8A6` and `#5EEAD4` highlights for the launcher and menus, `#134E4A` selection fills, `#2DD4BF` notification countdowns, and teal lock-screen rings.
 - `btop.theme`: Custom dark teal theme for `btop` CPU, memory, network, temperature, and process graphs.
-- `backgrounds/1-kirikage.jpg`: Bundled 2720×1530 sentinel wallpaper.
+- `backgrounds/1-kirikage.jpg`: Bundled 2688×1512 sentinel wallpaper (main).
+- `backgrounds/2-kirikage.jpg`: Original 2720×1530 sentinel wallpaper, with the scout's rifle.
 - `backgrounds/intros/1-kirikage.mp4`: 5.2-second mist-shadow boot and theme-switch intro (2560x1440, 24 fps, H.264).
+- `backgrounds/intros/2-kirikage.mp4`: Original intro for `2-kirikage.jpg`, played when you cycle to that wallpaper.
 - `extras/fastfetch/`: Optional `kiri-kage` Fastfetch config and ASCII sentinel emblem.
 - `extras/ghostty/Kirikage`: Optional light teal Ghostty theme (`#E2F2F0` canvas, `#0B1313` text, `#0D9488` cursor, `#99F6E4` selection).
 - `extras/hypr/looknfeel.lua`: Optional Hyprland geometry snippet (`10px` rounding, balanced gaps, light blur, `#134E4A` shadows).
