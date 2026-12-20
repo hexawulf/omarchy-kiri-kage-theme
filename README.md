@@ -20,7 +20,7 @@ Long after the lower districts go dark for the night, the scout and her sentry h
 
 ## Screenshots
 
-| Live desktop (Hyprland, Omarchy Shell, dock) | Palette and contrast preview (`omarchy agent look`) |
+| Live desktop (Hyprland, Omarchy Shell, Ghostty) | Palette and contrast preview (`omarchy agent look`) |
 |---|---|
 | ![kiri-kage live desktop](previews/desktop.jpg) | ![kiri-kage palette preview](previews/palette.png) |
 
