@@ -90,18 +90,34 @@ Then reload Hyprland and check for config errors:
 hyprctl reload && hyprctl configerrors
 ```
 
-### 4. Optional Fastfetch setup
+### 4. Optional Fastfetch theme
 
-[`extras/fastfetch/`](extras/fastfetch/) holds a `kiri-kage` Fastfetch config and ASCII sentinel emblem. They live under `extras/` so `omarchy theme install` does not treat them as root theme files.
+[`extras/fastfetch/`](extras/fastfetch/) holds a [Fastfetch](https://github.com/fastfetch-cli/fastfetch) layout with true-color pixel art. It shows the traveller in the green parka and the box-headed sentinel in dry grass. Pick the version that matches your terminal background.
 
-To install them locally, save a copy of any existing config and copy both files into `~/.config/fastfetch/`:
+| Dark terminal (the Omarchy default for this theme) | Light Ghostty theme (`Kirikage`, step 5) |
+|---|---|
+| ![Kiri-kage Fastfetch theme on a dark terminal](previews/fastfetch-dark.png) | ![Kiri-kage Fastfetch theme on the light Ghostty theme](previews/fastfetch.png) |
+| `config-dark.jsonc` | `config.jsonc` |
+
+An install from the Omarchy Marketplace can leave out the `extras/` folder, so clone the repository first:
 
 ```bash
-mkdir -p ~/.config/fastfetch
-[ -f ~/.config/fastfetch/config.jsonc ] && cp ~/.config/fastfetch/config.jsonc ~/.config/fastfetch/config.jsonc.bak
-cp ~/.config/omarchy/themes/kiri-kage/extras/fastfetch/config.jsonc ~/.config/fastfetch/config.jsonc
-cp ~/.config/omarchy/themes/kiri-kage/extras/fastfetch/logo.txt ~/.config/fastfetch/logo.txt
-fastfetch
+git clone https://github.com/hexawulf/omarchy-kiri-kage-theme.git
+mkdir -p ~/.config/fastfetch/themes/kiri-kage
+cp omarchy-kiri-kage-theme/extras/fastfetch/* ~/.config/fastfetch/themes/kiri-kage/
+```
+
+Show the dark version once without changing your setup:
+
+```bash
+fastfetch -c ~/.config/fastfetch/themes/kiri-kage/config-dark.jsonc
+```
+
+To make it the default, save a copy of your current config and link the new one. Link `config.jsonc` instead if you use the light Ghostty theme.
+
+```bash
+[ -e ~/.config/fastfetch/config.jsonc ] && mv ~/.config/fastfetch/config.jsonc ~/.config/fastfetch/config.jsonc.bak
+ln -s ~/.config/fastfetch/themes/kiri-kage/config-dark.jsonc ~/.config/fastfetch/config.jsonc
 ```
 
 ### 5. Optional Ghostty light theme (`Kirikage`)
@@ -187,7 +203,7 @@ This repository targets the Omarchy 4.x template engine. It is a dark theme (no 
 - `btop.theme`: Custom dark teal theme for `btop` CPU, memory, network, temperature, and process graphs.
 - `backgrounds/1-kirikage.jpg`: Bundled 2688×1512 sentinel wallpaper (main).
 - `backgrounds/intros/1-kirikage.mp4`: 5.2-second mist-shadow boot and theme-switch intro (2560x1440, 24 fps, H.264).
-- `extras/fastfetch/`: Optional `kiri-kage` Fastfetch config and ASCII sentinel emblem.
+- `extras/fastfetch/`: Fastfetch layouts and pixel art for dark terminals (`config-dark.jsonc`, `logo-dark.txt`) and for the light Ghostty theme (`config.jsonc`, `logo.txt`).
 - `extras/ghostty/Kirikage`: Optional light teal Ghostty theme (`#E2F2F0` canvas, `#0B1313` text, `#0D9488` cursor, `#99F6E4` selection).
 - `extras/hypr/looknfeel.lua`: Optional Hyprland geometry snippet (`10px` rounding, balanced gaps, light blur, `#134E4A` shadows).
 - `preview.png` and `previews/`: Live desktop, palette, and animated WebP intro previews.
