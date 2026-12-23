@@ -2,6 +2,8 @@
 
 > "Sentinel of the Mist Shadow." A dark theme for [Omarchy](https://omarchy.org/) built on the canonical 0xWulf teal palette.
 
+[![Listed on Omarchy Theme Marketplace](https://themes.omarchy.org/badge-logo.svg)](https://themes.omarchy.org/themes/kiri-kage)
+
 ![kiri-kage live desktop](previews/desktop.jpg)
 
 ## The story of Kirikage no Banpei
