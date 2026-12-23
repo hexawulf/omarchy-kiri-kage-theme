@@ -26,11 +26,9 @@ Long after the lower districts go dark for the night, the scout and her sentry h
 
 ### Boot and theme-switch intro
 
-The looping preview below shows the intro made for this theme. Coastal fog sweeps across the ridge and clears into the static sentinel wallpaper.
+Omarchy 4.5 and newer play [`backgrounds/intros/1-kirikage.mp4`](backgrounds/intros/1-kirikage.mp4) automatically at login or when you switch to **kiri-kage**. Coastal fog sweeps across the ridge and clears into the static sentinel wallpaper. Select the preview below for the full 2560x1440 video.
 
-The repository does not include the full video. Omarchy 4.5 and newer can play an intro at login and when you switch themes. To use your own clip, save it as `backgrounds/intros/1-kirikage.mp4` in the theme folder.
-
-![kiri-kage mist-shadow intro preview](previews/intro-kirikage.webp)
+[![kiri-kage mist-shadow intro preview](previews/intro-kirikage.webp)](backgrounds/intros/1-kirikage.mp4)
 
 ---
 
@@ -205,6 +203,7 @@ This repository targets the Omarchy 4.x template engine. It is a dark theme (no 
 - `btop.theme`: Custom dark teal theme for `btop` CPU, memory, network, temperature, and process graphs.
 - `chromium.theme`: Browser frame color that matches the top bar.
 - `backgrounds/1-kirikage.jpg`: Bundled 2688×1512 sentinel wallpaper (main).
+- `backgrounds/intros/1-kirikage.mp4`: 5.2-second mist-shadow boot and theme-switch intro (2560x1440, 24 fps, H.264).
 - `extras/fastfetch/`: Fastfetch layouts and pixel art for dark terminals (`config-dark.jsonc`, `logo-dark.txt`) and for the light Ghostty theme (`config.jsonc`, `logo.txt`).
 - `extras/ghostty/Kirikage`: Optional light teal Ghostty theme (`#E2F2F0` canvas, `#0B1313` text, `#0D9488` cursor, `#99F6E4` selection).
 - `extras/hypr/looknfeel.lua`: Optional Hyprland geometry snippet (`10px` rounding, balanced gaps, light blur, `#134E4A` shadows).
