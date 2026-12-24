@@ -26,11 +26,17 @@ Long after the lower districts go dark for the night, the scout and her sentry h
 |---|---|
 | ![kiri-kage live desktop](previews/desktop.jpg) | ![kiri-kage palette preview](previews/palette.png) |
 
-### Boot and theme-switch intro
+### Intro
 
-Omarchy 4.5 and newer play [`backgrounds/intros/1-kirikage.mp4`](backgrounds/intros/1-kirikage.mp4) automatically at login or when you switch to **kiri-kage**. Coastal fog sweeps across the ridge and clears into the static sentinel wallpaper. Select the preview below for the full 2560x1440 video.
+[![The scout and her sentry walk through the misty field](previews/intro-kirikage.webp)](backgrounds/intros/1-kirikage.mp4)
 
-[![kiri-kage mist-shadow intro preview](previews/intro-kirikage.webp)](backgrounds/intros/1-kirikage.mp4)
+Wind moves the grass on the empty ridge. Then the scout and her sentry walk into view from the left, cross the field, and slow down until the picture becomes the wallpaper. Omarchy 4.5 and newer play [`backgrounds/intros/1-kirikage.mp4`](backgrounds/intros/1-kirikage.mp4) once, at login or when you switch to **kiri-kage**. The video is 3840x2160 and 11 seconds long.
+
+### Animated wallpaper
+
+[![The sentry lowers its head to the scout while the wind moves the grass](previews/loop-kirikage.webp)](backgrounds/loops/1-kirikage.mp4)
+
+After the intro, the two rest on the ridge. Wind moves the grass and her hair, fog drifts past, and the sentry lowers its head to look at her. The loop is 3840x2160 and 7.7 seconds long. The videos have no sound.
 
 ---
 
@@ -205,11 +211,12 @@ This repository targets the Omarchy 4.x template engine. It is a dark theme (no 
 - `btop.theme`: Custom dark teal theme for `btop` CPU, memory, network, temperature, and process graphs.
 - `chromium.theme`: Browser frame color that matches the top bar.
 - `backgrounds/1-kirikage.jpg`: Bundled 2688×1512 sentinel wallpaper (main).
-- `backgrounds/intros/1-kirikage.mp4`: 5.2-second mist-shadow boot and theme-switch intro (2560x1440, 24 fps, H.264).
+- `backgrounds/intros/1-kirikage.mp4`: 11-second intro for login and theme switch (3840x2160, 24 fps, H.264).
+- `backgrounds/loops/1-kirikage.mp4`: 7.7-second animated wallpaper (3840x2160, 24 fps, H.264).
 - `extras/fastfetch/`: Fastfetch layouts and pixel art for dark terminals (`config-dark.jsonc`, `logo-dark.txt`) and for the light Ghostty theme (`config.jsonc`, `logo.txt`).
 - `extras/ghostty/Kirikage`: Optional light teal Ghostty theme (`#E2F2F0` canvas, `#0B1313` text, `#0D9488` cursor, `#99F6E4` selection).
 - `extras/hypr/looknfeel.lua`: Optional Hyprland geometry snippet (`10px` rounding, balanced gaps, light blur, `#134E4A` shadows).
-- `preview.png` and `previews/`: Live desktop, palette, and animated WebP intro previews.
+- `preview.png` and `previews/`: Live desktop, palette, and animated WebP previews of the intro and the loop.
 
 ---
 
@@ -217,3 +224,5 @@ This repository targets the Omarchy 4.x template engine. It is a dark theme (no 
 
 Created by Erling Wulf Weinreich (0xWulf) · `dev@0xwulf.dev`  
 Licensed under the [MIT License](LICENSE).
+
+Google Veo 3.1 made the movement of the intro and the animated wallpaper at 1080p. The videos are enlarged to 4K.
