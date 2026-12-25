@@ -36,7 +36,27 @@ Wind moves the grass on the empty ridge. Then the scout and her sentry walk into
 
 [![The sentry lowers its head to the scout while the wind moves the grass](previews/loop-kirikage.webp)](backgrounds/loops/1-kirikage.mp4)
 
-After the intro, the two rest on the ridge. Wind moves the grass and her hair, fog drifts past, and the sentry lowers its head to look at her. The loop is 3840x2160 and 7.7 seconds long. The videos have no sound.
+After the intro, the two rest on the ridge. Wind moves the grass and her hair, fog drifts past, and the sentry lowers its head to look at her. The loop is 3840x2160 and 7.7 seconds long. The videos have no sound. You can [turn it off or on](#turn-the-animated-wallpaper-on-or-off) with one command.
+
+## Turn the animated wallpaper on or off
+
+Copy one of these commands into a terminal. You do not need to download anything first.
+
+**Off** (show the still wallpaper):
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/hexawulf/omarchy-theme-extras/main/loop.sh | bash -s off
+```
+
+**On** (play the animated wallpaper again):
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/hexawulf/omarchy-theme-extras/main/loop.sh | bash -s on
+```
+
+The switch works for every Omarchy theme with an animated wallpaper. It stays set after a restart, a theme change, or a theme update. The intro still plays once.
+
+**Power use:** The animated wallpaper plays all the time, like the ones in the stock Omarchy themes. It stops behind a fullscreen window. On a desktop with a GeForce RTX 2080 Ti, the graphics card used about 90 W with the animation and about 50 W with the still wallpaper. Other graphics cards can differ. The [Omarchy manual](https://github.com/omacom/omarchy/blob/HEAD/manual/40-backgrounds.md) says that laptops on battery show the still wallpaper.
 
 ---
 
@@ -107,26 +127,35 @@ hyprctl reload && hyprctl configerrors
 | ![Kiri-kage Fastfetch theme on a dark terminal](previews/fastfetch-dark.png) | ![Kiri-kage Fastfetch theme on the light Ghostty theme](previews/fastfetch.png) |
 | `config-dark.jsonc` | `config.jsonc` |
 
-An install from the Omarchy Marketplace can leave out the `extras/` folder, so clone the repository first:
+Install the layout with the script from [omarchy-theme-extras](https://github.com/hexawulf/omarchy-theme-extras):
 
 ```bash
-git clone https://github.com/hexawulf/omarchy-kiri-kage-theme.git
-mkdir -p ~/.config/fastfetch/themes/kiri-kage
-cp omarchy-kiri-kage-theme/extras/fastfetch/* ~/.config/fastfetch/themes/kiri-kage/
+git clone https://github.com/hexawulf/omarchy-theme-extras.git
+cd omarchy-theme-extras
+./fastfetch-theme.sh install kiri-kage
 ```
 
-Show the dark version once without changing your setup:
+This installs the version for a dark terminal. If you use the light Ghostty theme from step 5, add `--light`:
 
 ```bash
-fastfetch -c ~/.config/fastfetch/themes/kiri-kage/config-dark.jsonc
+./fastfetch-theme.sh install kiri-kage --light
 ```
 
-To make it the default, save a copy of your current config and link the new one. Link `config.jsonc` instead if you use the light Ghostty theme.
+The script also adds an Omarchy hook. Fastfetch then uses the layout while the theme is active and returns to your own layout with other themes. It keeps a copy of your current config as `default.jsonc`. Add `--dry-run` to see the actions first.
+
+Run `./fastfetch-theme.sh uninstall kiri-kage` to remove it. The layout needs a Nerd Font and a terminal with true color. This also works if you installed the theme from the Omarchy Marketplace.
+
+#### Compact layout for small screens
+
+The compact layout needs only 61 columns and 18 rows. It fits half of a 1366x768 laptop screen.
+
+![Kiri-kage compact Fastfetch layout](previews/fastfetch-compact-dark.png)
 
 ```bash
-[ -e ~/.config/fastfetch/config.jsonc ] && mv ~/.config/fastfetch/config.jsonc ~/.config/fastfetch/config.jsonc.bak
-ln -s ~/.config/fastfetch/themes/kiri-kage/config-dark.jsonc ~/.config/fastfetch/config.jsonc
+./fastfetch-theme.sh install kiri-kage --compact
 ```
+
+Add `--light` here too if you use the light Ghostty theme. To go back to the full layout, run the same command without `--compact`.
 
 ### 5. Optional Ghostty light theme (`Kirikage`)
 
@@ -213,7 +242,7 @@ This repository targets the Omarchy 4.x template engine. It is a dark theme (no 
 - `backgrounds/1-kirikage.jpg`: Bundled 2688×1512 sentinel wallpaper (main).
 - `backgrounds/intros/1-kirikage.mp4`: 11-second intro for login and theme switch (3840x2160, 24 fps, H.264).
 - `backgrounds/loops/1-kirikage.mp4`: 7.7-second animated wallpaper (3840x2160, 24 fps, H.264).
-- `extras/fastfetch/`: Fastfetch layouts and pixel art for dark terminals (`config-dark.jsonc`, `logo-dark.txt`) and for the light Ghostty theme (`config.jsonc`, `logo.txt`).
+- `extras/fastfetch/`: Fastfetch layouts and pixel art for dark terminals (`config-dark.jsonc`, `logo-dark.txt`) and for the light Ghostty theme (`config.jsonc`, `logo.txt`). The `-compact` files are the versions for small screens.
 - `extras/ghostty/Kirikage`: Optional light teal Ghostty theme (`#E2F2F0` canvas, `#0B1313` text, `#0D9488` cursor, `#99F6E4` selection).
 - `extras/hypr/looknfeel.lua`: Optional Hyprland geometry snippet (`10px` rounding, balanced gaps, light blur, `#134E4A` shadows).
 - `preview.png` and `previews/`: Live desktop, palette, and animated WebP previews of the intro and the loop.
