@@ -22,9 +22,13 @@ Long after the lower districts go dark for the night, the scout and her sentry h
 
 ## Screenshots
 
-| Live desktop (Hyprland, Omarchy Shell, Ghostty) | Palette and contrast preview (`omarchy agent look`) |
+| Live desktop (Hyprland, Omarchy Shell, Ghostty) | Ghostty ANSI & coding view |
 |---|---|
-| ![kiri-kage live desktop](previews/desktop.jpg) | ![kiri-kage palette preview](previews/palette.png) |
+| ![kiri-kage live desktop](previews/desktop.jpg) | ![kiri-kage Ghostty coding view](previews/ghostty-coding.png) |
+
+| Tiled workflow, menu & notification | Palette card |
+|---|---|
+| ![kiri-kage tiled workflow](previews/workflow-tiled.png) | ![kiri-kage palette card](previews/palette.png) |
 
 ### Intro
 
@@ -157,11 +161,11 @@ The compact layout needs only 61 columns and 18 rows. It fits half of a 1366x768
 
 Add `--light` here too if you use the light Ghostty theme. To go back to the full layout, run the same command without `--compact`.
 
-### 5. Optional Ghostty light theme (`Kirikage`)
+### 5. Standalone Ghostty themes (`Kirikage` and `Kirikage-Light`)
 
-[`extras/ghostty/Kirikage`](extras/ghostty/Kirikage) is a light teal theme for Ghostty. It flips the dark desktop palette onto a pale mist-teal canvas (`#E2F2F0`) with `#0B1313` text (16.29:1 contrast), a `#0D9488` cursor, and `#99F6E4` selections.
+[`extras/ghostty/Kirikage`](extras/ghostty/Kirikage) is the primary dark teal theme for Ghostty (`#0B1313` canvas, `#E2F2F0` text, `#14B8A6` cursor, `#134E4A` selection), matching the dark desktop. An optional light teal variant is also included at [`extras/ghostty/Kirikage-Light`](extras/ghostty/Kirikage-Light) (`#E2F2F0` canvas, `#0B1313` text).
 
-If you installed this theme with Omarchy, copy the file into your Ghostty themes directory:
+If you installed this theme with Omarchy, copy the theme into your Ghostty themes directory:
 
 ```bash
 mkdir -p ~/.config/ghostty/themes
@@ -176,14 +180,7 @@ curl -fsSL https://raw.githubusercontent.com/hexawulf/omarchy-kiri-kage-theme/ma
   -o ~/.config/ghostty/themes/Kirikage
 ```
 
-Then set `theme = Kirikage` in `~/.config/ghostty/config`. On Omarchy, comment out the dynamic theme include line so Ghostty keeps the light palette:
-
-```ini
-# config-file = ?"~/.local/state/omarchy/current/theme/ghostty.conf"
-theme = Kirikage
-```
-
-Reload running Ghostty windows with `omarchy-restart-terminal` (or `Ctrl + Shift + ,` in Ghostty).
+Then set `theme = Kirikage` in `~/.config/ghostty/config` (or install with `ghostty-theme.sh install kiri-kage` from [omarchy-theme-extras](https://github.com/hexawulf/omarchy-theme-extras)). Reload running Ghostty windows with `omarchy-restart-terminal` (or `Ctrl + Shift + ,` in Ghostty).
 
 ---
 
@@ -216,8 +213,8 @@ Every surface, border, accent, and text token uses the exact canonical 0xWulf te
 | Bright Black (`8`) / `muted` | Fog slate | `#5F8F8B` | `oklch(0.615 0.0523 189.3)` | 5.18:1 |
 | Red (`1`) | Rust crimson | `#E06C75` | `oklch(0.671 0.1448 17.0)` | 5.88:1 |
 | Bright Red (`9`) | Bright rust rose | `#F48790` | `oklch(0.744 0.1329 15.6)` | 7.80:1 |
-| Green (`2`) | Wet moorland jade | `#34D399` | `oklch(0.773 0.1535 163.2)` | 9.78:1 |
-| Bright Green (`10`) | Luminous jade | `#6EE7B7` | `oklch(0.845 0.1299 165.0)` | 12.34:1 |
+| Green (`2`) | Wet moorland emerald | `#58D178` | `oklch(0.770 0.1664 149.5)` | 9.68:1 |
+| Bright Green (`10`) | Luminous emerald | `#84E69E` | `oklch(0.846 0.1373 151.1)` | 12.35:1 |
 | Yellow (`3`) | Sodium fog-lamp | `#E6C07B` | `oklch(0.826 0.0974 81.6)` | 10.92:1 |
 | Bright Yellow (`11`) | Pale sodium glow | `#F2D398` | `oklch(0.879 0.0831 83.1)` | 13.03:1 |
 | Blue (`4`) | Glacier mist blue | `#38BDF8` | `oklch(0.754 0.1390 232.7)` | 8.78:1 |
@@ -243,7 +240,7 @@ This repository targets the Omarchy 4.x template engine. It is a dark theme (no 
 - `backgrounds/intros/1-kirikage.mp4`: 11-second intro for login and theme switch (3840x2160, 24 fps, H.264).
 - `backgrounds/loops/1-kirikage.mp4`: 7.7-second animated wallpaper (3840x2160, 24 fps, H.264).
 - `extras/fastfetch/`: Fastfetch layouts and pixel art for dark terminals (`config-dark.jsonc`, `logo-dark.txt`) and for the light Ghostty theme (`config.jsonc`, `logo.txt`). The `-compact` files are the versions for small screens.
-- `extras/ghostty/Kirikage`: Optional light teal Ghostty theme (`#E2F2F0` canvas, `#0B1313` text, `#0D9488` cursor, `#99F6E4` selection).
+- `extras/ghostty/Kirikage` and `extras/ghostty/Kirikage-Light`: Standalone dark teal Ghostty theme (`#0B1313` canvas) and optional light teal variant (`#E2F2F0` canvas).
 - `extras/hypr/looknfeel.lua`: Optional Hyprland geometry snippet (`10px` rounding, balanced gaps, light blur, `#134E4A` shadows).
 - `preview.png` and `previews/`: Live desktop, palette, and animated WebP previews of the intro and the loop.
 

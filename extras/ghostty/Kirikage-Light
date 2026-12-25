@@ -1,0 +1,28 @@
+# Kirikage-Light (霧影の番兵): Optional Light Teal Theme for Ghostty
+# Source palette: 0xWulf Teal Palette (#14B8A6 / #0D9488 / #0F766E / #99F6E4 / #134E4A)
+# Optional light terminal variant (#E2F2F0) for pairing with the dark Omarchy kiri-kage desktop.
+
+background = #E2F2F0
+foreground = #0B1313
+cursor-color = #0D9488
+cursor-text = #F0FDFA
+selection-background = #99F6E4
+selection-foreground = #0B1313
+
+# ANSI palette (canonical 0xWulf light-mode teal tokens and dark inks)
+palette = 0=#0B1313
+palette = 1=#B83A4B
+palette = 2=#1B7A5A
+palette = 3=#936201
+palette = 4=#1D5E8C
+palette = 5=#6D4AA3
+palette = 6=#0F766E
+palette = 7=#4A6F6B
+palette = 8=#134E4A
+palette = 9=#CF4759
+palette = 10=#158A65
+palette = 11=#B47810
+palette = 12=#2574AD
+palette = 13=#7E57C2
+palette = 14=#0D9488
+palette = 15=#5E8480

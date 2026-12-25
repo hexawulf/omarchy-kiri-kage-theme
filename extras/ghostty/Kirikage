@@ -1,28 +1,37 @@
-# Kirikage (霧影の番兵): 0xWulf Canonical Light Teal Theme for Ghostty
+# Kirikage (霧影の番兵): 0xWulf Canonical Dark Teal Theme for Ghostty
 # Source palette: 0xWulf Teal Palette (#14B8A6 / #0D9488 / #0F766E / #99F6E4 / #134E4A)
-# Pairs a light teal terminal surface (#E2F2F0) with the dark Omarchy kiri-kage desktop.
+# Matches the dark Omarchy kiri-kage desktop (#0B1313 canvas, #E2F2F0 ink).
+#
+# Install:
+#   mkdir -p ~/.config/ghostty/themes
+#   cp extras/ghostty/Kirikage ~/.config/ghostty/themes/Kirikage
+#
+# Activate in ~/.config/ghostty/config:
+#   theme = Kirikage
 
-background = #E2F2F0
-foreground = #0B1313
-cursor-color = #0D9488
-cursor-text = #F0FDFA
-selection-background = #99F6E4
-selection-foreground = #0B1313
+background = #0B1313
+foreground = #E2F2F0
+cursor-color = #14B8A6
+cursor-text = #0B1313
+selection-background = #134E4A
+selection-foreground = #E2F2F0
 
-# ANSI palette (canonical 0xWulf light-mode teal tokens and dark inks)
+# Normal colors (0-7)
 palette = 0=#0B1313
-palette = 1=#B83A4B
-palette = 2=#1B7A5A
-palette = 3=#936201
-palette = 4=#1D5E8C
-palette = 5=#6D4AA3
-palette = 6=#0F766E
-palette = 7=#4A6F6B
-palette = 8=#134E4A
-palette = 9=#CF4759
-palette = 10=#158A65
-palette = 11=#B47810
-palette = 12=#2574AD
-palette = 13=#7E57C2
-palette = 14=#0D9488
-palette = 15=#5E8480
+palette = 1=#E06C75
+palette = 2=#58D178
+palette = 3=#E6C07B
+palette = 4=#38BDF8
+palette = 5=#A78BFA
+palette = 6=#14B8A6
+palette = 7=#E2F2F0
+
+# Bright colors (8-15)
+palette = 8=#5F8F8B
+palette = 9=#F48790
+palette = 10=#84E69E
+palette = 11=#F2D398
+palette = 12=#7DD3FC
+palette = 13=#C4B5FD
+palette = 14=#5EEAD4
+palette = 15=#F0FDFA
